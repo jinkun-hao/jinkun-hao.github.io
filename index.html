@@ -64,6 +64,11 @@
     font-weight: 700;
   }
 
+  .author-self {
+    color: #c62828;
+    font-weight: 700;
+  }
+
   /* 顶部个人介绍 */
   .intro {
     font-size: 14px;
@@ -107,6 +112,9 @@
     object-fit: contain;
     object-position: left center;
     display: block;
+  }
+  #roomwright .publication-image img {
+    object-position: center;
   }
   .publication-image + td p:empty {
     display: none;
@@ -293,9 +301,9 @@
               <p style="font-family:verdana"> My research focuses on generative simulation and embodied AI, with three current directions:
               </p>
               <ul style="font-family:verdana">
+                <li><strong>Data-generation &amp; Environment for Embodied Agent:</strong> generating synthetic data, simulation-ready 3D environments, and interactive articulated assets for embodied agents through agentic 3D design, including <a href="#marc">MARC</a>, <a href="#roomwright">RoomWright</a>, <a href="#mesatask">MesaTask</a>, <a href="#code-as-room">Code-as-Room</a>, <a href="#stable">STABLE</a>, and <a href="#robovip">RoboVIP</a>.</li>
                 <li><strong>Embodied AI and dexterous-hand VLAs:</strong> exploring how large-scale egocentric-view videos can improve dexterous-hand policies for interaction, manipulation, and generalization.</li>
-                <li><strong>Interactive world models:</strong> building scalable world simulators for multi-agent and egocentric interactions, including <a href="#egosim">EgoSim</a> and <a href="#metaworld">MetaWorld</a>.</li>
-                <li><strong>Scalable embodied environment generation:</strong> creating simulation-ready 3D environments and embodied interaction assets through agentic 3D design, including <a href="#mesatask">MesaTask</a>, <a href="#code-as-room">Code-as-Room</a>, <a href="#stable">STABLE</a>, and <a href="#robovip">RoboVIP</a>.</li>
+                <li><strong>Interactive world models:</strong> building scalable world simulators for multi-agent and egocentric interactions, including <a href="#egosim">EgoSim</a>, <a href="#metaworld">MetaWorld</a>, and <a href="#cocode-world">CoCode-World</a>.</li>
               </ul>
  
  
@@ -370,7 +378,7 @@
             <td style="padding:20px;width:75%;vertical-align:middle">
               <papertitle>EgoSim: Egocentric World Simulator for Embodiment Interaction Generation</papertitle>
               <br>
-              <strong>Jinkun Hao</strong>*, <a href="https://github.com/Luyitas">Mingda Jia</a>*, <a href="#">Ruiyan Wang</a>, <a href="https://xh-liu.github.io/">Xihui Liu</a>, <a href="https://yiranran.github.io/">Ran Yi</a>, <a href="https://dmcv.sjtu.edu.cn/people/">Lizhuang Ma</a>, <a href="https://oceanpang.github.io/">Jiangmiao Pang</a>, <a href="https://sheldontsui.github.io/">Xudong Xu</a>
+              <strong class="author-self">Jinkun Hao</strong>*, <a href="https://github.com/Luyitas">Mingda Jia</a>*, <a href="#">Ruiyan Wang</a>, <a href="https://xh-liu.github.io/">Xihui Liu</a>, <a href="https://yiranran.github.io/">Ran Yi</a>, <a href="https://dmcv.sjtu.edu.cn/people/">Lizhuang Ma</a>, <a href="https://oceanpang.github.io/">Jiangmiao Pang</a>, <a href="https://sheldontsui.github.io/">Xudong Xu</a>
               <br>
               <strong><em>ECCV</em>, 2026</strong>
               <br>
@@ -391,7 +399,7 @@
             <td style="padding:20px;width:75%;vertical-align:middle">
               <papertitle>MesaTask: Towards Task-Driven Tabletop Scene Generation via 3D Spatial Reasoning</papertitle>
               <br>
-              <strong>Jinkun Hao</strong>*, <a href="#">Naifu Liang</a>*, <a href="#">Zhen Luo</a>*, <a href="https://sheldontsui.github.io/">Xudong Xu</a>‡, <a href="#">Weipeng Zhong</a>, <a href="https://yiranran.github.io/">Ran Yi</a>, <a href="#">Yichen Jin</a>, <a href="https://zhaoyanglyu.github.io/">Zhaoyang Lyu</a>, <a href="#">Feng Zheng</a>, <a href="https://dmcv.sjtu.edu.cn/people/">Lizhuang Ma</a>, <a href="https://oceanpang.github.io/">Jiangmiao Pang</a>
+              <strong class="author-self">Jinkun Hao</strong>*, <a href="#">Naifu Liang</a>*, <a href="#">Zhen Luo</a>*, <a href="https://sheldontsui.github.io/">Xudong Xu</a>‡, <a href="#">Weipeng Zhong</a>, <a href="https://yiranran.github.io/">Ran Yi</a>, <a href="#">Yichen Jin</a>, <a href="https://zhaoyanglyu.github.io/">Zhaoyang Lyu</a>, <a href="#">Feng Zheng</a>, <a href="https://dmcv.sjtu.edu.cn/people/">Lizhuang Ma</a>, <a href="https://oceanpang.github.io/">Jiangmiao Pang</a>
               <br>
               <strong><em>NeurIPS</em>, 2025 (<span style="color: red;">Spotlight (Top 2%)</span>)</strong>
               <br>
@@ -405,6 +413,42 @@
             </td>
           </tr>
 
+          <tr id="roomwright">
+            <td class="publication-image">
+              <a href="https://arxiv.org/pdf/2608.18840">
+                <img src="./static/RoomWright.png" alt="RoomWright scene showing functional interactions with a fan, lamp, and kettle">
+              </a>
+            </td>
+            <td style="padding:20px;width:75%;vertical-align:middle">
+              <papertitle>Beyond Placement and Articulation: Usage-Driven Code Scenes for Embodied Interaction</papertitle>
+              <br>
+              Zijian Xiao, Zipeng Ye, <strong class="author-self">Jinkun Hao</strong>, Xiong Yang, Yuchen Xie, <a href="https://yiranran.github.io/">Ran Yi</a>
+              <br>
+              <strong>Arxiv 2026</strong>
+              <br>
+              <a href="https://arxiv.org/pdf/2608.18840">paper</a>
+            </td>
+          </tr>
+
+          <tr id="marc">
+            <td class="publication-image">
+              <a href="https://demianmusk.github.io/MARC-Home/">
+                <img src="./static/MARC.png" alt="MARC-generated articulated mechanisms in a workshop">
+              </a>
+            </td>
+            <td style="padding:20px;width:75%;vertical-align:middle">
+              <papertitle>MARC: Mechanism-Aware Reflective Correction for Articulated Object Code Generation</papertitle>
+              <br>
+              Xiong Yang*, <strong class="author-self">Jinkun Hao</strong>*, Zijian Xiao, Zipeng Ye, Yuchen Xie, <a href="https://yiranran.github.io/">Ran Yi</a>
+              <br>
+              <strong>Preprint, 2026</strong>
+              <br>
+              <a href="https://demianmusk.github.io/MARC-Home/">project page</a>
+              /
+              <a href="https://demianmusk.github.io/MARC-Home/assets/MARC-paper.pdf">paper</a>
+            </td>
+          </tr>
+
           <tr id="metaworld">
             <td class="publication-image">
               <img src="./static/MetaWorld.png">
@@ -412,7 +456,7 @@
             <td style="padding:20px;width:75%;vertical-align:middle">
               <papertitle>MetaWorld: Scaling Multi-Agent Video World Model from Single-view Video Data</papertitle>
               <br>
-              <a href="https://sjtuplayer.github.io/">Teng Hu</a>, Mingchun Lu, Yating Wang, <a href="https://zhangzjn.github.io/">Jiangning Zhang</a>, <strong>Jinkun Hao</strong>, Ye Pan, <a href="https://yiranran.github.io/">Ran Yi</a>, <a href="https://dmcv.sjtu.edu.cn/people/">Lizhuang Ma</a>, Dacheng Tao
+              <a href="https://sjtuplayer.github.io/">Teng Hu</a>, Mingchun Lu, Yating Wang, <a href="https://zhangzjn.github.io/">Jiangning Zhang</a>, <strong class="author-self">Jinkun Hao</strong>, Ye Pan, <a href="https://yiranran.github.io/">Ran Yi</a>, <a href="https://dmcv.sjtu.edu.cn/people/">Lizhuang Ma</a>, Dacheng Tao
               <br>
               <strong>Arxiv 2026</strong>
               <br>
@@ -426,6 +470,25 @@
             </td>
           </tr>
 
+          <tr id="cocode-world">
+            <td class="publication-image">
+              <a href="https://iapple233.github.io/CCW/">
+                <img src="./static/CoCode-World.png" alt="CoCode-World paired player views for interaction, fighting, riding, and exploration">
+              </a>
+            </td>
+            <td style="padding:20px;width:75%;vertical-align:middle">
+              <papertitle>CoCode-World: Shared 3D Proxy Representation for Multi-Player World Models</papertitle>
+              <br>
+              Qirui Li, Xin Zhang, Yabo Chen, <strong class="author-self">Jinkun Hao</strong>, Paul L. Rosin, Yu-Kun Lai, Haibin Huang, Yin Chen, <a href="https://yiranran.github.io/">Ran Yi</a>, Chi Zhang
+              <br>
+              <strong>Arxiv 2026</strong>
+              <br>
+              <a href="https://iapple233.github.io/CCW/">project page</a>
+              /
+              <a href="https://arxiv.org/pdf/2611.15602">paper</a>
+            </td>
+          </tr>
+
           <tr id="physagent">
             <td class="publication-image">
               <img src="./static/physagent.png">
@@ -433,7 +496,7 @@
             <td style="padding:20px;width:75%;vertical-align:middle">
               <papertitle>PhysAgent: Reflective Agentic Physics Control for Physically Plausible Video Generation</papertitle>
               <br>
-              Qirui Li, <strong>Jinkun Hao</strong>, Yibo Li, <a href="https://yiranran.github.io/">Ran Yi</a>, Paul L. Rosin, Yu-Kun Lai
+              Qirui Li, <strong class="author-self">Jinkun Hao</strong>, Yibo Li, <a href="https://yiranran.github.io/">Ran Yi</a>, Paul L. Rosin, Yu-Kun Lai
               <br>
               <strong>Arxiv 2026</strong>
               <br>
@@ -454,7 +517,7 @@
             <td style="padding:20px;width:75%;vertical-align:middle">
               <papertitle>Code-as-Room: Generating 3D Rooms from Top-Down View Images via Agentic Code Synthesis</papertitle>
               <br>
-              <a href="https://yxuanar.github.io/">Yixuan Yang</a>, <a href="https://scholar.google.com/citations?user=hYXbJgcAAAAJ&hl=zh-CN">Zhen Luo</a>, <a href="https://ganwanshui.github.io/">Wanshui Gan</a>, <strong>Jinkun Hao</strong>, <a href="https://huggingface.co/Junrulu">Junru Lu</a>, Jinghao Yan, <a href="https://zhaoyanglyu.github.io/">Zhaoyang Lyu</a>, <a href="https://sheldontsui.github.io/">Xudong Xu</a>
+              <a href="https://yxuanar.github.io/">Yixuan Yang</a>, <a href="https://scholar.google.com/citations?user=hYXbJgcAAAAJ&hl=zh-CN">Zhen Luo</a>, <a href="https://ganwanshui.github.io/">Wanshui Gan</a>, <strong class="author-self">Jinkun Hao</strong>, <a href="https://huggingface.co/Junrulu">Junru Lu</a>, Jinghao Yan, <a href="https://zhaoyanglyu.github.io/">Zhaoyang Lyu</a>, <a href="https://sheldontsui.github.io/">Xudong Xu</a>
               <br>
               <strong>Arxiv 2026</strong>
               <br>
@@ -477,7 +540,7 @@
             <td style="padding:20px;width:75%;vertical-align:middle">
               <papertitle>STABLE: Simulation-Ready Tabletop Layout Generation via a Semantics–Physics Dual System</papertitle>
               <br>
-              <a href="https://scholar.google.com/citations?user=hYXbJgcAAAAJ&hl=zh-CN">Zhen Luo</a>, <a href="https://yxuanar.github.io/">Yixuan Yang</a>, <a href="https://sheldontsui.github.io/">Xudong Xu</a>, <strong>Jinkun Hao</strong>, <a href="https://zhaoyanglyu.github.io/">Zhaoyang Lyu</a>, <a href="https://jinkun-hao.github.io/#">Feng Zheng</a>, <a href="https://oceanpang.github.io/">Jiangmiao Pang</a>, <a href="https://yanweifu.github.io/index.html">Yanwei Fu</a>
+              <a href="https://scholar.google.com/citations?user=hYXbJgcAAAAJ&hl=zh-CN">Zhen Luo</a>, <a href="https://yxuanar.github.io/">Yixuan Yang</a>, <a href="https://sheldontsui.github.io/">Xudong Xu</a>, <strong class="author-self">Jinkun Hao</strong>, <a href="https://zhaoyanglyu.github.io/">Zhaoyang Lyu</a>, <a href="https://jinkun-hao.github.io/#">Feng Zheng</a>, <a href="https://oceanpang.github.io/">Jiangmiao Pang</a>, <a href="https://yanweifu.github.io/index.html">Yanwei Fu</a>
               <br>
               <strong><em>ICML</em>, 2026</strong>
               <br>
@@ -496,7 +559,7 @@
                         <td style="padding:20px;width:75%;vertical-align:middle">
                           <papertitle>RoboVIP: Multi-View Video Generation with Visual Identity Prompting Augments Robot Manipulation</papertitle>
                           <br>
-                          <a href="https://kiteretsu77.github.io/BoyangWang/">Boyang Wang</a>, <a href="https://haoranzhangumich.github.io/">Haoran Zhang</a>, <a href="https://hishujie.github.io/">Shujie Zhang</a>, <strong>Jinkun Hao</strong>, <a href="https://github.com/Luyitas">Mingda Jia</a>, <a href="#">Qi Lv</a>,  <a href="https://myc634.github.io/yuchengmao/">Yucheng Mao</a>, <a href="https://zhaoyanglyu.github.io/">Zhaoyang Lyu</a>, <a href="https://zeng-jia.github.io/">Jia Zeng</a>, <a href="https://sheldontsui.github.io/">Xudong Xu</a>, <a href="https://oceanpang.github.io/">Jiangmiao Pang</a>
+                          <a href="https://kiteretsu77.github.io/BoyangWang/">Boyang Wang</a>, <a href="https://haoranzhangumich.github.io/">Haoran Zhang</a>, <a href="https://hishujie.github.io/">Shujie Zhang</a>, <strong class="author-self">Jinkun Hao</strong>, <a href="https://github.com/Luyitas">Mingda Jia</a>, <a href="#">Qi Lv</a>,  <a href="https://myc634.github.io/yuchengmao/">Yucheng Mao</a>, <a href="https://zhaoyanglyu.github.io/">Zhaoyang Lyu</a>, <a href="https://zeng-jia.github.io/">Jia Zeng</a>, <a href="https://sheldontsui.github.io/">Xudong Xu</a>, <a href="https://oceanpang.github.io/">Jiangmiao Pang</a>
               <br>
               <strong>Arxiv 2026</strong>
               <br>
@@ -519,7 +582,7 @@
                         <td style="padding:20px;width:75%;vertical-align:middle">
                           <papertitle>Stylized-Face: A Million-level Stylized Face Dataset for Face Recognition</papertitle>
                           <br>
-                          <a href="https://jethropeng.github.io/">Zhengyuan Peng</a>, <a href="#">Jianqing Xu</a>, <a href="#">Yuge Huang</a>, <strong>Jinkun Hao</strong>, <a href="#">Shouhong Ding</a>, <a href="#">Zhizhong Zhang</a>, <a href="https://tanxincs.github.io/">Xin Tan</a>, <a href="https://dmcv.sjtu.edu.cn/people/">Lizhuang Ma</a>
+                          <a href="https://jethropeng.github.io/">Zhengyuan Peng</a>, <a href="#">Jianqing Xu</a>, <a href="#">Yuge Huang</a>, <strong class="author-self">Jinkun Hao</strong>, <a href="#">Shouhong Ding</a>, <a href="#">Zhizhong Zhang</a>, <a href="https://tanxincs.github.io/">Xin Tan</a>, <a href="https://dmcv.sjtu.edu.cn/people/">Lizhuang Ma</a>
               <br>
                                         <strong><em>ICCV</em>, 2025</strong>
                                         <br>
@@ -537,7 +600,7 @@
                         <td style="padding:20px;width:75%;vertical-align:middle">
                           <papertitle>ID-Sculpt: ID-aware 3D Head Generation from Single In-the-wild Portrait Image</papertitle>
                           <br>
-                          <strong>Jinkun Hao</strong>, <a href="https://junshutang.github.io/">Junshu Tang</a>, <a href="https://zhangzjn.github.io/">Jiangning Zhang</a>, <a href="https://yiranran.github.io/">Ran Yi</a>, <a href="#">Yijia Hong</a>, <a href="#">Moran Li</a>, <a href="#">Weijian Cao</a>, <a href="#">Yating Wang</a>, <a href="#">Chengjie Wang</a>, <a href="https://dmcv.sjtu.edu.cn/people/">Lizhuang Ma</a>
+                          <strong class="author-self">Jinkun Hao</strong>, <a href="https://junshutang.github.io/">Junshu Tang</a>, <a href="https://zhangzjn.github.io/">Jiangning Zhang</a>, <a href="https://yiranran.github.io/">Ran Yi</a>, <a href="#">Yijia Hong</a>, <a href="#">Moran Li</a>, <a href="#">Weijian Cao</a>, <a href="#">Yating Wang</a>, <a href="#">Chengjie Wang</a>, <a href="https://dmcv.sjtu.edu.cn/people/">Lizhuang Ma</a>
               <br>
                                         <strong><em>AAAI</em>, 2025 </strong>
                           <br>
@@ -560,7 +623,7 @@
                         <td style="padding:20px;width:75%;vertical-align:middle">
                           <papertitle>ClotheDreamer: Text-guided garment generation with 3D gaussians</papertitle>
                           <br>
-                          Yufei Liu, Junshu Tang, Zheng Chu, Shijie Zhang, <strong>Jinkun Hao</strong>, Junwei Zhu, Dongjin Huang
+                          Yufei Liu, Junshu Tang, Zheng Chu, Shijie Zhang, <strong class="author-self">Jinkun Hao</strong>, Junwei Zhu, Dongjin Huang
               <br>
                                         <em>Arxiv</em>, 2024 
                           <br>
@@ -583,7 +646,7 @@
                         <td style="padding:20px;width:75%;vertical-align:middle">
                           <papertitle>Semi-supervised 3d object detection via adaptive pseudo-labeling</papertitle>
                           <br>
-                          <a href="#">Hongyi Xu</a>, <a href="#">Fengqi Liu</a>, <a href="#">Qianyu Zhou</a>, <strong>Jinkun Hao</strong>, <a href="#">Zhijie Cao</a>, <a href="#">Zhengyang Feng</a>, <a href="https://dmcv.sjtu.edu.cn/people/">Lizhuang Ma</a>
+                          <a href="#">Hongyi Xu</a>, <a href="#">Fengqi Liu</a>, <a href="#">Qianyu Zhou</a>, <strong class="author-self">Jinkun Hao</strong>, <a href="#">Zhijie Cao</a>, <a href="#">Zhengyang Feng</a>, <a href="https://dmcv.sjtu.edu.cn/people/">Lizhuang Ma</a>
               <br>
                                         <em>ICIP</em>, 2021 
                           <br>
@@ -604,7 +667,7 @@
                         <td style="padding:20px;width:75%;vertical-align:middle">
                           <papertitle>Confident Semantic Ranking Loss for Part Parsing</papertitle>
                           <br>
-                          <a href="https://tanxincs.github.io/">Xin Tan</a>, <a href="#">Jiachen Xu</a>, <a href="#">Zhou Ye</a>, <strong>Jinkun Hao</strong>, <a href="https://dmcv.sjtu.edu.cn/people/">Lizhuang Ma</a>
+                          <a href="https://tanxincs.github.io/">Xin Tan</a>, <a href="#">Jiachen Xu</a>, <a href="#">Zhou Ye</a>, <strong class="author-self">Jinkun Hao</strong>, <a href="https://dmcv.sjtu.edu.cn/people/">Lizhuang Ma</a>
               <br>
                                         <em>ICME</em>, 2024 
                           <br>
