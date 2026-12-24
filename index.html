@@ -172,7 +172,7 @@
   /* Experience */
   .experience-grid {
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     margin: 2px 0 6px;
   }
   .experience-item {
@@ -218,18 +218,6 @@
     color: #888;
     font-size: 13px;
     line-height: 1.35;
-  }
-
-  @media (max-width: 820px) {
-    .experience-grid {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-    .experience-item:nth-child(odd) {
-      border-left: 0;
-    }
-    .experience-item:nth-child(n+3) {
-      border-top: 1px solid #ededed;
-    }
   }
 
   @media (max-width: 600px) {
@@ -354,13 +342,6 @@
 
         <heading>Experience</heading>
         <div class="experience-grid">
-          <div class="experience-item">
-            <a class="experience-logo" href="https://www.minimax.io/" aria-label="MiniMax">
-              <img src="./static/MiniMax.webp" alt="MiniMax logo">
-            </a>
-            <a class="experience-company" href="https://www.minimax.io/">MiniMax</a>
-            <p class="experience-period">2026.12 - Present</p>
-          </div>
           <div class="experience-item">
             <a class="experience-logo experience-logo--robbyant" href="https://www.robbyant.com/" aria-label="Ant Group - Robbyant">
               <img src="./static/Robbyant Ai Logo PNG SVG Vector.svg" alt="Robbyant logo">
